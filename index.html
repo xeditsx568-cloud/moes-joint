@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mo's Joint — Abu Dhabi's Favorite Burger Spot</title>
+  <meta name="description" content="Mo's Joint — Premium burgers, fresh ingredients, fast service in Abu Dhabi. Dine-in, drive-through, delivery. Call 052 908 3816.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Floating action buttons -->
+  <div class="float-actions">
+    <a href="https://wa.me/971529083816" class="float-btn float-whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="tel:+971529083816" class="float-btn float-call" aria-label="Call">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+      <span>Call</span>
+    </a>
+    <a href="#menu" class="float-btn float-order" aria-label="Order Now">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+      <span>Order</span>
+    </a>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Mo's Joint</a>
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="tel:+971529083816" class="btn btn-nav">Call Now</a>
+      <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="tel:+971529083816" class="btn btn-primary btn-block">Call Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1 class="hero-title">Mo's Joint</h1>
+        <p class="hero-tagline">Abu Dhabi's Favorite Burger Spot</p>
+        <div class="hero-rating">
+          <span class="stars">★★★★★</span>
+          <span class="rating-text">4.8 from 1,000+ reviews</span>
+        </div>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary btn-lg">View Menu</a>
+          <a href="#contact" class="btn btn-accent btn-lg">Order Now</a>
+          <a href="tel:+971529083816" class="btn btn-outline btn-lg">Call Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header animate">
+          <h2 class="section-title">About Mo's Joint</h2>
+          <p class="section-subtitle">Where quality meets speed</p>
+        </div>
+        <p class="about-text animate">
+          Mo's Joint is one of Abu Dhabi's most loved fast food restaurants, known for delicious burgers, fresh ingredients, and fast service. With over 1,000 reviews and a 4.8 rating, we are proud to serve high-quality comfort food to our customers.
+        </p>
+        <div class="about-icons animate">
+          <div class="about-icon-card">
+            <div class="about-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <span>Dine-in</span>
+          </div>
+          <div class="about-icon-card">
+            <div class="about-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            </div>
+            <span>Drive-through</span>
+          </div>
+          <div class="about-icon-card">
+            <div class="about-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+            </div>
+            <span>Delivery</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="section-header animate">
+          <h2 class="section-title">Our Menu</h2>
+          <p class="section-subtitle">Fresh ingredients, bold flavors</p>
+        </div>
+
+        <h3 class="menu-category animate">Burgers</h3>
+        <div class="menu-grid">
+          <article class="menu-card animate">
+            <div class="menu-card-image"><span>Beef Burger</span></div>
+            <div class="menu-card-body">
+              <h4 class="menu-card-title">Beef Burger</h4>
+              <p class="menu-card-desc">Juicy beef patty, fresh lettuce, tomato, and our signature sauce on a toasted brioche bun.</p>
+              <p class="menu-card-price">From AED 25</p>
+            </div>
+          </article>
+          <article class="menu-card animate">
+            <div class="menu-card-image"><span>Cheeseburger</span></div>
+            <div class="menu-card-body">
+              <h4 class="menu-card-title">Cheeseburger</h4>
+              <p class="menu-card-desc">Classic beef burger topped with melted cheddar, pickles, and house sauce.</p>
+              <p class="menu-card-price">From AED 28</p>
+            </div>
+          </article>
+          <article class="menu-card animate">
+            <div class="menu-card-image"><span>Grilled Chicken</span></div>
+            <div class="menu-card-body">
+              <h4 class="menu-card-title">Grilled Chicken Burger</h4>
+              <p class="menu-card-desc">Tender grilled chicken breast with mayo, lettuce, and tomato on a soft bun.</p>
+              <p class="menu-card-price">From AED 26</p>
+            </div>
+          </article>
+          <article class="menu-card animate">
+            <div class="menu-card-image"><span>Gluten Free</span></div>
+            <div class="menu-card-body">
+              <h4 class="menu-card-title">Gluten Free Burger</h4>
+              <p class="menu-card-desc">Same great taste with a gluten-free bun. Beef or chicken, your choice.</p>
+              <p class="menu-card-price">From AED 30</p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="menu-category animate">Sides</h3>
+        <div class="menu-grid">
+          <article class="menu-card animate">
+            <div class="menu-card-image"><span>Fries</span></div>
+            <div class="menu-card-body">
+              <h4 class="menu-card-title">Fries</h4>
+              <p class="menu-card-desc">Crispy golden fries, seasoned to perfection. Regular or loaded.</p>
+              <p class="menu-card-price">From AED 12</p>
+            </div>
+          </article>
+          <article class="menu-card animate">
+            <div class="menu-card-image"><span>Chicken Wings</span></div>
+            <div class="menu-card-body">
+              <h4 class="menu-card-title">Chicken Wings</h4>
+              <p class="menu-card-desc">Crispy wings with your choice of sauce — buffalo, BBQ, or honey garlic.</p>
+              <p class="menu-card-price">From AED 22</p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="menu-category animate">Drinks</h3>
+        <div class="menu-grid">
+          <article class="menu-card animate">
+            <div class="menu-card-image"><span>Curiosity Cola</span></div>
+            <div class="menu-card-body">
+              <h4 class="menu-card-title">Curiosity Cola</h4>
+              <p class="menu-card-desc">Our house cola — bold, refreshing, and uniquely Mo's.</p>
+              <p class="menu-card-price">AED 8</p>
+            </div>
+          </article>
+          <article class="menu-card animate">
+            <div class="menu-card-image"><span>Soft Drinks</span></div>
+            <div class="menu-card-body">
+              <h4 class="menu-card-title">Soft Drinks</h4>
+              <p class="menu-card-desc">Coca-Cola, Sprite, Fanta, and more. Fountain drinks, ice cold.</p>
+              <p class="menu-card-price">From AED 6</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-header animate">
+          <h2 class="section-title">What People Say</h2>
+          <p class="section-subtitle">Rated 4.8 ★ from 1,000+ reviews</p>
+        </div>
+        <div class="reviews-grid">
+          <blockquote class="review-card animate">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Amazing burgers and fast service. Highly recommend. Best spot in Abu Dhabi for a proper burger."</p>
+            <footer class="review-author">— Khalid M.</footer>
+          </blockquote>
+          <blockquote class="review-card animate">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Consistent quality every time. The cheeseburger is my go-to. Drive-through is super quick."</p>
+            <footer class="review-author">— Sarah A.</footer>
+          </blockquote>
+          <blockquote class="review-card animate">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Fresh ingredients, generous portions. Feels like a premium experience at a fair price. Will be back!"</p>
+            <footer class="review-author">— Omar H.</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header animate">
+          <h2 class="section-title">Find Us</h2>
+          <p class="section-subtitle">We'd love to hear from you</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info animate">
+            <div class="contact-block">
+              <h3>Address</h3>
+              <p>Sheikh Rashid Bin Saeed Al Maktoum Street<br>Abu Dhabi, UAE</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=F92Q%2BMH+Abu+Dhabi" target="_blank" rel="noopener" class="link">Get directions →</a>
+            </div>
+            <div class="contact-block">
+              <h3>Phone</h3>
+              <p><a href="tel:+971529083816">052 908 3816</a></p>
+              <a href="tel:+971529083816" class="btn btn-primary">Call Now</a>
+            </div>
+          </div>
+          <div class="contact-form-wrap animate">
+            <form class="contact-form" id="contactForm">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required placeholder="Your name">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" required placeholder="052 000 0000">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Questions or feedback?"></textarea>
+              <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            </form>
+          </div>
+        </div>
+        <div class="map-wrap animate">
+          <iframe src="https://www.google.com/maps?q=F92Q%2BMH+Abu+Dhabi&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="map-iframe" title="Mo's Joint location"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong>Mo's Joint</strong>
+          <p>Abu Dhabi's Favorite Burger Spot</p>
+        </div>
+        <div class="footer-contact">
+          <p><a href="tel:+971529083816">052 908 3816</a></p>
+          <p>Sheikh Rashid Bin Saeed Al Maktoum Street<br>Abu Dhabi, UAE</p>
+        </div>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="Instagram">ig</a>
+          <a href="https://wa.me/971529083816" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> Mo's Joint. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
